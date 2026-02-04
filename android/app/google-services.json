@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "731005562017",
+    "firebase_url": "https://rahihotel-ab702-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rahihotel-ab702",
+    "storage_bucket": "rahihotel-ab702.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731005562017:android:d73866aab9df06ddef94e0",
+        "android_client_info": {
+          "package_name": "com.example.rahul"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731005562017-bfpc0pa1mjpjug2qmnmjk7l7menoo92v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwgxCOeEIfId5kinWMvdqYMm4jpwWuZVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731005562017-bfpc0pa1mjpjug2qmnmjk7l7menoo92v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
